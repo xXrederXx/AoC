@@ -3,7 +3,7 @@ using Y2025.Day12;
 
 namespace AoC.Y2025.Day12;
 
-internal class Program
+internal static class Program
 {
     public static void Main(string[] args)
     {

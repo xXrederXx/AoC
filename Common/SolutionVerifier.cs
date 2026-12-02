@@ -1,6 +1,6 @@
 namespace AoC.Common;
 
-public class SolutionVerifier
+public static class SolutionVerifier
 {
     public static void VerifyAndLog(string prefix, string? expected, string accual)
     {

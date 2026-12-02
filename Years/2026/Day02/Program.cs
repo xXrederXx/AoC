@@ -2,7 +2,7 @@ using AoC.Common;
 
 namespace AoC.Y2026.Day02;
 
-internal class Program
+internal static class Program
 {
     public static void Main(string[] args)
     {

@@ -3,7 +3,7 @@ using ZLinq;
 
 namespace AoC.Y2025.Day08;
 
-internal class Program
+internal static class Program
 {
     public static void Main(string[] args)
     {

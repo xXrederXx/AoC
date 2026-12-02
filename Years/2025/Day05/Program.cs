@@ -2,7 +2,7 @@ using AoC.Common;
 
 namespace AoC.Y2025.Day05;
 
-internal class Program
+internal static class Program
 {
     record Range(long Start, long End)
     {
